@@ -1,12 +1,26 @@
 <p align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="VI Translator logo" width="160" />
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Learnit | VI Translator logo" width="160" />
 </p>
 
-<h1 align="center">VI Translator - Android</h1>
+<h1 align="center">Learnit | VI Translator - Android</h1>
 
 <p align="center">Live translations of your console game on your TV, with only a phone: no PC.</p>
 
 <p align="center"><a href="https://play.google.com/store/apps/details?id=app.vitranslator.phone"><b>Get it on Google Play</b></a> · <a href="https://github.com/vi-translator/vi-translator-android/releases/latest">or the APK from the latest release</a></p>
+
+---
+
+## This fork
+
+This is the **Learnit** build of VI Translator, forked from
+[vi-translator/vi-translator-android](https://github.com/vi-translator/vi-translator-android) at tag `v2.0.11`.
+The original project is licensed under the **GNU AGPL-3.0**; this fork stays under the same licence and keeps the
+original copyright notices in [LICENSE](LICENSE).
+
+Changes compared with upstream: the app name and launcher icon are now Learnit | VI Translator in every locale.
+The signed APK is attached to the
+[releases](https://github.com/ArashShafizadeh/vi-translator-android/releases). It is signed with a Learnit key, so the
+official app (or an older Learnit build signed with a different key) has to be uninstalled first.
 
 ---
 

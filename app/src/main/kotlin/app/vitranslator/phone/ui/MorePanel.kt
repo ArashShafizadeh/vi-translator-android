@@ -3,6 +3,10 @@ package app.vitranslator.phone.ui
 import android.view.Gravity
 import android.view.View
 import android.widget.LinearLayout
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
 import app.vitranslator.phone.Prefs
 import app.vitranslator.phone.R
 import app.vitranslator.phone.Updater
@@ -50,6 +54,21 @@ class MorePanel(h: Host) : Panel(h) {
             k.divider(),
             k.settingRow(R.drawable.ic_info, T("Version"), version),
         ).apply { setPadding(k.dp(16), k.dp(4), k.dp(16), k.dp(4)) })
+
+        add(k.section("Learnit · @learnitbyarash"))
+        for ((label, url) in listOf(
+            "YouTube" to "https://www.youtube.com/@learnitbyarash",
+            "Instagram" to "https://www.instagram.com/learnitbyarash/",
+            "Telegram" to "https://t.me/learnitbyarash",
+        )) {
+            add(k.settingRow(R.drawable.ic_globe, label, k.chevron()) {
+                try {
+                    h.act.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                } catch (_: ActivityNotFoundException) {
+                    Toast.makeText(h.act, url, Toast.LENGTH_LONG).show()
+                }
+            })
+        }
     }
 
     private fun tiles(a: View, b: View) = LinearLayout(h.act).apply {

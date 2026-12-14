@@ -22,6 +22,11 @@ The signed APK is attached to the
 [releases](https://github.com/ArashShafizadeh/vi-translator-android/releases). It is signed with a Learnit key, so the
 official app (or an older Learnit build signed with a different key) has to be uninstalled first.
 
+This fork is a rebrand only. Translation on the phone is done by Google ML Kit, which has no Persian model, so
+**offline Persian is not available on Android** — the Persian engine lives in the
+[desktop fork](https://github.com/ArashShafizadeh/vi-translator-desktop). On Android, Persian needs an online service.
+The bundled components and their licences are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
 ---
 
 ## What it does
